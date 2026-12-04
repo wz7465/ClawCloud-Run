@@ -14,8 +14,8 @@
   {
     "name": "bot-hosting",
     "url": "https://bot-hosting.net/a/billings",
-    "intervalDays": 4,
-    "lastLogin": 1796342400
+    "intervalDays": 3,
+    "lastLogin": 0
   },
   {
     "name": "serv00",
@@ -60,10 +60,10 @@
     "lastLogin": 1796169600
   },
   {
-    "name": "hidencloud",
-    "url": "https://dash.hidencloud.com/service/220150/manage",
-    "intervalDays": 7,
-    "lastLogin": 1795910400
+    "name": "enzonic",
+    "url": "https://panel.enzonic.com/server/c988b5b4/bot",
+    "intervalDays": 6,
+    "lastLogin": 0
   },
   {
     "name": "orihost",
@@ -81,6 +81,6 @@
     "name": "hostlio",
     "url": "https://www.hostlio.fr/dashboard/services/f15ba91c-e548-4904-9377-c8c84838af5b",
     "intervalDays": 29,
-    "lastLogin": 1794182400
+    "lastLogin": 0
   }
 ]
