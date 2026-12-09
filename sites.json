@@ -21,19 +21,19 @@
     "name": "serv00",
     "url": "https://panel2.serv00.com/login/?next=/",
     "intervalDays": 15,
-    "lastLogin": 1795478400
+    "lastLogin": 1796774400
   },
   {
     "name": "cpanelfree",
     "url": "https://cpanel.cpanelfree.com/index.php",
     "intervalDays": 15,
-    "lastLogin": 1795478400
+    "lastLogin": 1796774400
   },
   {
     "name": "x10hosting",
     "url": "https://x10hosting.com/login",
     "intervalDays": 15,
-    "lastLogin": 1795478400
+    "lastLogin": 1796774400
   },
   {
     "name": "pidginhost",
@@ -75,7 +75,7 @@
     "name": "coalbyte",
     "url": "https://coalbyte.com/en/dashboard/server?id=6ee6195e&tab=overview",
     "intervalDays": 4,
-    "lastLogin": 1796428800
+    "lastLogin": 1796774400
   },
   {
     "name": "hostlio",
