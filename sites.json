@@ -15,7 +15,7 @@
     "name": "bot-hosting",
     "url": "https://bot-hosting.net/a/billings",
     "intervalDays": 3,
-    "lastLogin": 1796601600
+    "lastLogin": 1796860800
   },
   {
     "name": "serv00",
@@ -39,7 +39,7 @@
     "name": "pidginhost",
     "url": "https://www.pidginhost.com/panel/cloud/servers/4211/",
     "intervalDays": 14,
-    "lastLogin": 1795651200
+    "lastLogin": 1796860800
   },
   {
     "name": "puratya",
@@ -57,13 +57,13 @@
     "name": "aclclouds",
     "url": "https://aclclouds.com/dashboard/projects4",
     "intervalDays": 4,
-    "lastLogin": 1796515200
+    "lastLogin": 1796860800
   },
   {
     "name": "enzonic",
     "url": "https://panel.enzonic.com/server/c988b5b4/bot",
     "intervalDays": 6,
-    "lastLogin": 1796342400
+    "lastLogin": 1796860800
   },
   {
     "name": "orihost",
