@@ -15,7 +15,7 @@
     "name": "bot-hosting",
     "url": "https://bot-hosting.net/a/billings",
     "intervalDays": 3,
-    "lastLogin": 1796860800
+    "lastLogin": 1797120000
   },
   {
     "name": "serv00",
@@ -75,7 +75,7 @@
     "name": "coalbyte",
     "url": "https://coalbyte.com/en/dashboard/server?id=6ee6195e&tab=overview",
     "intervalDays": 4,
-    "lastLogin": 1796774400
+    "lastLogin": 1797120000
   },
   {
     "name": "hostlio",
