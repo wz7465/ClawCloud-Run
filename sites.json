@@ -15,7 +15,7 @@
     "name": "bot-hosting",
     "url": "https://bot-hosting.net/a/billings",
     "intervalDays": 3,
-    "lastLogin": 1797638400
+    "lastLogin": 1797897600
   },
   {
     "name": "serv00",
@@ -57,19 +57,19 @@
     "name": "aclclouds",
     "url": "https://aclclouds.com/dashboard/projects4",
     "intervalDays": 4,
-    "lastLogin": 1797552000
+    "lastLogin": 1797897600
   },
   {
     "name": "enzonic",
     "url": "https://panel.enzonic.com/server/c988b5b4/bot",
     "intervalDays": 6,
-    "lastLogin": 1797379200
+    "lastLogin": 1797897600
   },
   {
     "name": "orihost",
     "url": "https://panel.orihost.com/server/f39ac8a3",
     "intervalDays": 7,
-    "lastLogin": 1797292800
+    "lastLogin": 1797897600
   },
   {
     "name": "coalbyte",
