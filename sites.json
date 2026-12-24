@@ -21,25 +21,25 @@
     "name": "serv00",
     "url": "https://panel2.serv00.com/login/?next=/",
     "intervalDays": 15,
-    "lastLogin": 1796774400
+    "lastLogin": 1798070400
   },
   {
     "name": "cpanelfree",
     "url": "https://cpanel.cpanelfree.com/index.php",
     "intervalDays": 15,
-    "lastLogin": 1796774400
+    "lastLogin": 1798070400
   },
   {
     "name": "x10hosting",
     "url": "https://x10hosting.com/login",
     "intervalDays": 15,
-    "lastLogin": 1796774400
+    "lastLogin": 1798070400
   },
   {
     "name": "pidginhost",
     "url": "https://www.pidginhost.com/panel/cloud/servers/4211/",
     "intervalDays": 14,
-    "lastLogin": 1796860800
+    "lastLogin": 1798070400
   },
   {
     "name": "puratya",
