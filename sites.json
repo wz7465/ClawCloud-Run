@@ -3,7 +3,7 @@
     "name": "lunes",
     "url": "https://betadash.lunes.host/servers/99016",
     "intervalDays": 7,
-    "lastLogin": 1798243200
+    "lastLogin": 1798848000
   },
   {
     "name": "wispbyte",
@@ -75,12 +75,12 @@
     "name": "coalbyte",
     "url": "https://coalbyte.com/en/dashboard/server?id=6ee6195e&tab=overview",
     "intervalDays": 4,
-    "lastLogin": 1798502400
+    "lastLogin": 1798848000
   },
   {
     "name": "hostlio",
     "url": "https://www.hostlio.fr/dashboard/services/f15ba91c-e548-4904-9377-c8c84838af5b",
     "intervalDays": 29,
-    "lastLogin": 1796342400
+    "lastLogin": 1798848000
   }
 ]
